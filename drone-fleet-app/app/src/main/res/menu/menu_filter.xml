@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/all"
+        android:title="All Drones" />
+    <item
+        android:id="@+id/flying"
+        android:title="Flying" />
+    <item
+        android:id="@+id/idle"
+        android:title="Idle" />
+    <item
+        android:id="@+id/charging"
+        android:title="Charging" />
+</menu>
